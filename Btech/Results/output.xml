@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.11.8 on darwin)" generated="2025-11-06T15:39:38.918688" rpa="false" schemaversion="5">
+<suite id="s1" name="Search for product and add to cart TC" source="/Users/mohamedsallam/Desktop/Btech/Tests/Search_for_product_and_add_to_cart_TC.robot">
+<test id="s1-t1" name="Search and add to cart scenario" line="11">
+<kw name="Open_Browser_Home">
+<msg time="2025-11-06T15:39:39.032852" level="FAIL">No keyword with name 'Open_Browser_Home' found. Did you try using keyword 'SeleniumLibrary.Open Browser' and forgot to use enough whitespace between keyword and arguments?</msg>
+<status status="FAIL" start="2025-11-06T15:39:39.032819" elapsed="0.000065">No keyword with name 'Open_Browser_Home' found. Did you try using keyword 'SeleniumLibrary.Open Browser' and forgot to use enough whitespace between keyword and arguments?</status>
+</kw>
+<kw name="Search_for_iphone">
+<status status="NOT RUN" start="2025-11-06T15:39:39.032980" elapsed="0.000017"/>
+</kw>
+<kw name="Select_the_first_result">
+<status status="NOT RUN" start="2025-11-06T15:39:39.033061" elapsed="0.000014"/>
+</kw>
+<kw name="Add-product-to-cart">
+<status status="NOT RUN" start="2025-11-06T15:39:39.033132" elapsed="0.000013"/>
+</kw>
+<kw name="Navigate To Cart">
+<status status="NOT RUN" start="2025-11-06T15:39:39.033201" elapsed="0.000013"/>
+</kw>
+<status status="FAIL" start="2025-11-06T15:39:39.031325" elapsed="0.001977">No keyword with name 'Open_Browser_Home' found. Did you try using keyword 'SeleniumLibrary.Open Browser' and forgot to use enough whitespace between keyword and arguments?</status>
+</test>
+<status status="FAIL" start="2025-11-06T15:39:38.919335" elapsed="0.114160"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Search for product and add to cart TC" id="s1" pass="0" fail="1" skip="0">Search for product and add to cart TC</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-11-06T15:39:39.030713" level="ERROR">Error in file '/Users/mohamedsallam/Desktop/Btech/Tests/Search_for_product_and_add_to_cart_TC.robot' on line 3: Resource file 'Resources/Common.robot' does not exist.</msg>
+<msg time="2025-11-06T15:39:39.030828" level="ERROR">Error in file '/Users/mohamedsallam/Desktop/Btech/Tests/Search_for_product_and_add_to_cart_TC.robot' on line 4: Resource file 'Resources/Po/Search_For_Iphone.robot' does not exist.</msg>
+<msg time="2025-11-06T15:39:39.030901" level="ERROR">Error in file '/Users/mohamedsallam/Desktop/Btech/Tests/Search_for_product_and_add_to_cart_TC.robot' on line 5: Resource file 'Resources/Po/Select_the_first_search _result.robot' does not exist.</msg>
+<msg time="2025-11-06T15:39:39.030969" level="ERROR">Error in file '/Users/mohamedsallam/Desktop/Btech/Tests/Search_for_product_and_add_to_cart_TC.robot' on line 6: Resource file 'Resources/Po/Add_To_cart.robot' does not exist.</msg>
+<msg time="2025-11-06T15:39:39.031032" level="ERROR">Error in file '/Users/mohamedsallam/Desktop/Btech/Tests/Search_for_product_and_add_to_cart_TC.robot' on line 7: Resource file 'Resources/Po/Navigate_to_cart.robot' does not exist.</msg>
+</errors>
+</robot>
